@@ -24,9 +24,9 @@ so every run writes byte-identical output.
 
 ## Badges
 
-![competition](https://make.fun/badge/u-pangg7-the-best-advice-i-ever-got-358cefb0.svg)
-![rank](https://make.fun/badge/u-pangg7-the-best-advice-i-ever-got-358cefb0/maoza119900/u-pangg7-the-best-advice-i-ever-got-358cefb0/rank.svg)
-![reward](https://make.fun/badge/u-pangg7-the-best-advice-i-ever-got-358cefb0/maoza119900/u-pangg7-the-best-advice-i-ever-got-358cefb0/reward.svg)
+[![make.fun · u-pangg7-the-best-advice-i-ever-got-358cefb0](https://make.fun/badge/u-pangg7-the-best-advice-i-ever-got-358cefb0.svg)](https://make.fun/bounty/u-pangg7-the-best-advice-i-ever-got-358cefb0?utm_source=github&utm_medium=readme&utm_campaign=u-pangg7-the-best-advice-i-ever-got-358cefb0)
+[![rank](https://make.fun/badge/u-pangg7-the-best-advice-i-ever-got-358cefb0/maoza119900/u-pangg7-the-best-advice-i-ever-got-358cefb0/rank.svg)](https://make.fun/bounty/u-pangg7-the-best-advice-i-ever-got-358cefb0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pangg7-the-best-advice-i-ever-got-358cefb0)
+[![reward](https://make.fun/badge/u-pangg7-the-best-advice-i-ever-got-358cefb0/maoza119900/u-pangg7-the-best-advice-i-ever-got-358cefb0/reward.svg)](https://make.fun/bounty/u-pangg7-the-best-advice-i-ever-got-358cefb0?utm_source=github&utm_medium=readme&utm_campaign=u-pangg7-the-best-advice-i-ever-got-358cefb0)
 
 ## License
 
